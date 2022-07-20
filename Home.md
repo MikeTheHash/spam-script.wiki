@@ -22,7 +22,7 @@
     pip install sys
     python3 spam-script-GUI-v1.1.py
 
-### Install on windows:
+## Install on windows:
     pip install kivy
     pip install pyautogui
     python3 spam-script-GUI-v1.1.py
